@@ -47,7 +47,7 @@ Durante o desenvolvimento do projeto, foram aplicados conceitos e técnicas da E
 - [Documentação e arquivos do Clubify](./Unidade5_ProcessoDeProducaoDeRequisitos)
 - [Repositório original da equipe](https://github.com/ericasilva9/Engenharia-de-Requisitos/tree/main/Unidade%205)
 - [Protótipo no Figma](https://www.figma.com/proto/ndmYmNI4wDaGU2mhLOdiZI/Clubify?node-id=0-1&t=66AfOE5Mjmh60eMG-1)
-
+- [Acessar o site Clubify](https://adrianolis.github.io/Engenharia_de_Requisitos_2026/Unidade5_ProcessoDeProducaoDeRequisitos/clubify/)
 ## 🛠️ Ferramentas e tecnologias utilizadas
 
 - Git e GitHub;
