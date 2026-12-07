@@ -24,6 +24,7 @@ Documentar os conhecimentos adquiridos ao longo da disciplina, abordando os fund
 | Código-fonte da aplicação | [Pasta Clubify](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/) |
 | Protótipo no Figma | [Acessar protótipo](https://www.figma.com/proto/ndmYmNI4wDaGU2mhLOdiZI/Clubify?node-id=0-1&t=66AfOE5Mjmh60eMG-1) |
 | Documentação em PDF — casos de uso | [Acessar documentação](https://github.com/adrianolis/Engenharia_de_Requisitos_2026/blob/main/Unidade5_ProcessoDeProducaoDeRequisitos/Do_Requisito_ao_Diagrama_de_Casos_de_Uso_Unidade5.pdf) |
+| Matriz MoSCoW — Clubify | [Acessar PDF](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clubify_Unidade4_MoSCoW.pdf) |
 | Avaliação da Comunidade | [Documento/formulário preenchido](https://docs.google.com/document/d/1tb9uMr6w3YE9ZPiW28o3fFvi6VuDddGvyLjPoqFM_rg/edit?usp=sharing) |
 | Repositório original da equipe | [GitHub da Erica](https://github.com/ericasilva9/Engenharia-de-Requisitos) |
 
@@ -92,11 +93,16 @@ Os perfis dos usuários e suas necessidades estão definidos no documento **Ator
 - [Atores e suas funcionalidades](Unidade5_ProcessoDeProducaoDeRequisitos/Atores%20e%20suas%20funcionalidades.pdf)
 - [Consultar documentação da Unidade 5](Unidade5_ProcessoDeProducaoDeRequisitos/)
 
-Perfis representados (os públicos do clube incluem discentes, docentes e colaboradores):
+Perfis de referência (personas sintéticas propostas a partir dos públicos da documentação, não entrevistas individuais):
 
-- **Candidata a sócia:** deseja conhecer modalidades, realizar o cadastro, escolher uma atividade e acompanhar sua situação no clube.
-- **Sócia:** deseja consultar mensalidades, documentos, dados cadastrais e informações de acessibilidade.
-- **Administradora:** deseja cadastrar e consultar sócios, gerenciar modalidades, turmas, horários, documentos e pagamentos simulados.
+| Perfil | Características | Necessidades | Expectativas |
+|---|---|---|---|
+| Discente | Estudante com rotina de aulas | Consultar horários, vagas e valores | Inscrição autônoma em atividade compatível com sua rotina |
+| Docente | Professor vinculado à instituição | Consultar modalidades e regras | Informações claras e acompanhamento da inscrição |
+| Colaborador | Funcionário da instituição | Identificar atividades elegíveis e mensalidades | Cadastro simples e consulta de documentos |
+| Administrador | Responsável pela gestão do clube | Organizar sócios, turmas, vagas e pagamentos | Controle centralizado e informações consistentes |
+
+A documentação apresenta uma divergência: a introdução menciona exclusivamente colaboradores e docentes, mas a lista de perfis e o RF08 incluem discentes. Adota-se aqui a lista de perfis e o RF08, sujeito à confirmação da equipe.
 
 Evidências no projeto:
 
@@ -137,26 +143,57 @@ Evidências:
 
 ### Backlog Estimado
 
-Os pontos representam uma estimativa relativa de esforço: **1 = baixa**, **3 = média** e **5 = alta complexidade**.
+Priorização proposta na atividade MoSCoW da Unidade 4, com esforço relativo em Story Points (1 muito baixo, 2 baixo, 3 médio, 5 alto, 8 muito alto). As estimativas precisam de validação da equipe.
 
 | ID | Requisito | Prioridade | Estimativa |
 |---|---|---|---:|
-| RF01 | Cadastro de sócios | Must | 5 pontos |
+| RF01 | Página inicial | Must | 3 pontos |
 | RF02 | Consulta de modalidades | Must | 3 pontos |
-| RF03 | Consulta de horários e mensalidades | Must | 3 pontos |
-| RF04 | Inscrição em modalidade | Must | 5 pontos |
-| RF05 | Área do sócio | Must | 5 pontos |
-| RF06 | Gestão administrativa de sócios | Must | 5 pontos |
-| RF07 | Gestão de modalidades e turmas | Should | 5 pontos |
-| RF08 | Validação simulada de documentos | Should | 3 pontos |
-| RF09 | Registro simulado de pagamentos | Should | 3 pontos |
-| RF10 | Avaliação física e acessibilidade | Could | 3 pontos |
-| RF11 | Banco de dados real | Won't | Fora do escopo |
-| RF12 | Integração financeira real | Won't | Fora do escopo |
+| RF03 | Regras e contato | Must | 2 pontos |
+| RF04 | Cadastro de sócios | Must | 5 pontos |
+| RF05 | Login simulado | Must | 3 pontos |
+| RF07 | Inscrição em modalidade | Must | 5 pontos |
+| RF08 | Verificação de elegibilidade | Must | 3 pontos |
+| RF09 | Cálculo de mensalidades | Must | 3 pontos |
+| RF10 | Envio simulado de atestado médico | Must | 3 pontos |
+| RF11 | Consulta de inscrições e mensalidades | Must | 5 pontos |
+| RF13 | Gerenciamento de sócios | Must | 5 pontos |
+| RF14 | Gerenciamento de modalidades e turmas | Must | 5 pontos |
+| RF15 | Validação de atestados e registro de pagamentos | Must | 5 pontos |
+| RF19 | Avaliação física obrigatória | Must | 5 pontos |
+| RF20 | Registro de necessidades de acessibilidade | Must | 3 pontos |
+| RF22 | Limitação de alunos por professor | Must | 3 pontos |
+| RF23 | Bloqueio de inscrições em turmas lotadas | Must | 3 pontos |
+| RF24 | Orientações de segurança da piscina | Must | 2 pontos |
+| RF12 | Edição de dados cadastrais | Should | 3 pontos |
+| RF16 | Avisos e orientações | Should | 2 pontos |
+| RF17 | Informações detalhadas sobre modalidades | Should | 3 pontos |
+| RF21 | Consulta do status de acessibilidade | Should | 3 pontos |
+| RF25 | Configuração dos valores das mensalidades | Should | 5 pontos |
+| RF06 | Recuperação simulada de senha | Could | 3 pontos |
+| RF18 | Ícone Saiba mais | Could | 2 pontos |
 
-Artefato relacionado:
+**Resumo:** 18 Must, 5 Should e 2 Could. Won’t Have: banco de dados real, servidor próprio, pagamentos reais, envio de e-mails, armazenamento real de documentos e autenticação real. Esses itens não recebem códigos RF oficiais.
 
-- [Matriz MoSCoW](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clinica_VidaMais_Unidade4_MoSCoW.pdf)
+- [Matriz MoSCoW — Clubify](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clubify_Unidade4_MoSCoW.pdf)
+
+### Requisitos não funcionais
+
+| ID | Requisito |
+|---|---|
+| RNF01 | Interface responsiva em computadores, tablets e celulares. |
+| RNF02 | Cadastro intuitivo sem treinamento prévio. |
+| RNF03 | Paleta predominantemente azul e contraste adequado. |
+| RNF04 | Carregamento em até 3 segundos em banda larga comum. |
+| RNF05 | Compatibilidade com versões atuais de Chrome, Firefox, Edge e Safari. |
+| RNF06 | Publicação no GitHub Pages, com disponibilidade dependente da plataforma. |
+| RNF07 | Tratamento de dados conforme LGPD; apenas dados fictícios no protótipo. |
+| RNF08 | Código HTML, CSS e JavaScript separado e padronizado. |
+| RNF09 | Informações de acessibilidade claras e compreensíveis. |
+| RNF10 | Formulários de avaliação física organizados e orientados. |
+| RNF11 | Tratamento adequado de informações de saúde e acessibilidade conforme LGPD. |
+
+Os requisitos de segurança e privacidade são objetivos da solução, não garantias de proteção de dados reais.
 
 ### Avaliação da Comunidade
 
@@ -169,20 +206,37 @@ O formulário é mantido no Google Docs; sua consulta depende das permissões de
 
 ### Rastreabilidade
 
-| Requisito | História de usuário | Critério de aceitação | Evidência |
-|---|---|---|---|
-| RF01 — Cadastro | Como candidata a sócia, quero criar meu cadastro para me inscrever no clube. | Dados obrigatórios são aceitos e o cadastro fica disponível. | [Cadastro](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
-| RF02 — Modalidades | Como usuária, quero consultar modalidades para escolher uma atividade. | Modalidades são exibidas com informações correspondentes. | [Modalidades](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/modalidades.html) |
-| RF03 — Horários e mensalidades | Como sócia, quero consultar horários e mensalidades. | Horário e valor correspondem à modalidade selecionada. | [Painel do sócio](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/painel-socio.html) |
-| RF04 — Inscrição | Como candidata a sócia, quero realizar minha inscrição. | A inscrição é criada e exibida na área do sócio. | [Cadastro](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
-| RF05 — Área do sócio | Como sócia, quero acompanhar minha situação administrativa. | Dados, mensalidades e documentos ficam acessíveis. | [Painel do sócio](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/painel-socio.html) |
-| RF06 — Administração | Como administradora, quero gerenciar sócios. | A administradora consulta e altera registros simulados. | [Gestão de sócios](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/socios.html) |
-| RF07 — Modalidades e turmas | Como administradora, quero atualizar turmas e vagas. | Alterações ficam disponíveis na consulta pública. | [Gestão de modalidades](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/modalidades.html) |
-| RF08 — Documentos | Como administradora, quero consultar documentos. | A situação documental pode ser consultada e alterada. | [Detalhe do sócio](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/socio-detalhe.html) |
-| RF09 — Pagamentos | Como administradora, quero registrar mensalidades. | A situação da mensalidade fica disponível ao sócio. | [Gestão de valores](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/valores.html) |
-| RF10 — Avaliação física e acessibilidade | Como candidata a sócia, quero informar minhas condições físicas e necessidades de acessibilidade. | O fluxo de cadastro permite registrar essas informações. | [Cadastro](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+Histórias e critérios propostos a partir dos requisitos oficiais. As páginas indicam artefatos associados, não comprovação de implementação ou testes.
 
-RF11 e RF12 estão fora do escopo e não possuem entregas de implementação. Os critérios acima descrevem o comportamento esperado; os links indicam os artefatos associados, não constituindo por si só comprovação de testes.
+| Requisito | História de usuário | Critério de aceitação | Artefato associado |
+|---|---|---|---|
+| RF01 — Página inicial | Como visitante, quero conhecer o clube. | A página apresenta o clube e atalhos principais. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/index.html) |
+| RF02 — Consulta de modalidades | Como visitante, quero consultar atividades. | São exibidos dias, horários, local, valor e público. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/modalidades.html) |
+| RF03 — Regras e contato | Como visitante, quero consultar regras e contato. | Regras e informações de contato estão acessíveis. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/edital.html) |
+| RF04 — Cadastro de sócios | Como visitante, quero criar meu cadastro. | O formulário exige nome, CPF, nascimento, contato e categoria. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF05 — Login simulado | Como sócio, quero acessar minha área. | Credenciais fictícias válidas permitem acesso à área correspondente. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/login.html) |
+| RF06 — Recuperação simulada de senha | Como sócio, quero recuperar meu acesso. | O fluxo simulado orienta a recuperação sem enviar e-mail. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/login.html) |
+| RF07 — Inscrição em modalidade | Como sócio, quero realizar uma inscrição. | Cada inscrição contém somente uma modalidade. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF08 — Verificação de elegibilidade | Como sócio, quero inscrever-me em atividade compatível. | Categorias não elegíveis não conseguem concluir a inscrição. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF09 — Cálculo de mensalidades | Como sócio, quero conhecer o valor devido. | O valor exibido corresponde à categoria selecionada. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF10 — Envio simulado de atestado médico | Como sócio, quero registrar meu atestado. | O nome do arquivo e o status pendente, aprovado ou recusado podem ser consultados. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF11 — Consulta de inscrições e mensalidades | Como sócio, quero acompanhar minhas inscrições. | Inscrições ativas e situação das mensalidades são exibidas. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/painel-socio.html) |
+| RF12 — Edição de dados cadastrais | Como sócio, quero atualizar meus dados. | Alterações válidas permanecem disponíveis no navegador. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/perfil.html) |
+| RF13 — Gerenciamento de sócios | Como administrador, quero gerenciar sócios. | É possível listar, buscar, editar e inativar registros simulados. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/socios.html) |
+| RF14 — Gerenciamento de modalidades e turmas | Como administrador, quero organizar turmas. | Modalidades, turmas, horários e vagas podem ser cadastrados e editados. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/modalidades.html) |
+| RF15 — Validação de atestados e registro de pagamentos | Como administrador, quero acompanhar documentos e pagamentos. | É possível alterar o status do atestado e registrar pagamentos simulados. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/socio-detalhe.html) e [Valores](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/valores.html) |
+| RF16 — Avisos e orientações | Como visitante, quero consultar avisos. | Orientações de utilização das instalações são apresentadas. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/index.html) |
+| RF17 — Informações detalhadas sobre modalidades | Como visitante, quero conhecer detalhes das atividades. | Categoria, horários, valores, regras e características são apresentados. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/modalidades.html) |
+| RF18 — Ícone Saiba mais | Como visitante, quero entender as categorias. | O ícone abre informações adicionais sobre a categoria. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF19 — Avaliação física obrigatória | Como sócio, quero preencher minha avaliação física. | A inscrição não avança sem o preenchimento obrigatório. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF20 — Registro de necessidades de acessibilidade | Como sócio, quero informar minhas necessidades. | O formulário permite registrar necessidades de acessibilidade com dados fictícios. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF21 — Consulta do status de acessibilidade | Como sócio, quero acompanhar meu status de acessibilidade. | Meu Perfil exibe a situação registrada. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/perfil.html) |
+| RF22 — Limitação de alunos por professor | Como administrador, quero respeitar a capacidade de natação. | A capacidade não excede 10 alunos por professor. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/modalidades.html) |
+| RF23 — Bloqueio de inscrições em turmas lotadas | Como sócio, quero inscrever-me apenas em turma disponível. | Uma turma lotada impede novas inscrições. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/cadastro.html) |
+| RF24 — Orientações de segurança da piscina | Como sócio, quero conhecer as regras de segurança. | São informadas profundidade, vestimenta adequada e obrigatoriedade de touca. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/edital.html) |
+| RF25 — Configuração dos valores das mensalidades | Como administrador, quero configurar mensalidades. | Valores podem ser configurados conforme custos de funcionamento e manutenção. | [Página](Unidade5_ProcessoDeProducaoDeRequisitos/clubify/pages/admin/valores.html) |
+
+RF06: recuperação apenas simulada, sem tela exclusiva prevista. Todos os critérios permanecem sujeitos a testes.
 
 Diagramas relacionados:
 
@@ -197,7 +251,7 @@ Diagramas relacionados:
 | Unidade 1 | Visão geral da Engenharia de Requisitos | [Pasta da Unidade 1](Unidade1_Visao_geral_EngenhariaRequisitos/) |
 | Unidade 2 | Análise de negócio — IIBA e BABOK | [Pasta da Unidade 2](Unidade2_AnaliseDeNegocio/) |
 | Unidade 3 | BPM e CBOK | [Pasta da Unidade 3](Unidade3_GerenciamentoProcessosNegocio/) |
-| Unidade 4 | Técnica MoSCoW | [Pasta da Unidade 4](Unidade4_CaracterizacaoEngenhariaRequisitos/) — [Matriz MoSCoW](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clinica_VidaMais_Unidade4_MoSCoW.pdf) |
+| Unidade 4 | Técnica MoSCoW | [Pasta da Unidade 4](Unidade4_CaracterizacaoEngenhariaRequisitos/) — [Matriz MoSCoW](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clubify_Unidade4_MoSCoW.pdf) |
 | Unidade 5 | Produção de requisitos, UML e projeto final | [Pasta da Unidade 5](Unidade5_ProcessoDeProducaoDeRequisitos/) |
 | Unidade 6 | Processo de gerenciamento de requisitos — história em quadrinhos | [Pasta da Unidade 6](Unidade6_ProcessoGerenciamentoRequisitos/) — [História em quadrinhos](Unidade6_ProcessoGerenciamentoRequisitos/Imagens/historia%20em%20quadrinho.md) |
 | Unidade 7 | Engenharia de Requisitos no contexto ágil | [Pasta da Unidade 7](Unidade7_EngenhariaRequisitosContextoAgil/) — [Documento](Unidade7_EngenhariaRequisitosContextoAgil/Gest%C3%A3o%20%C3%81gil%20de%20Software.md) |
@@ -207,7 +261,7 @@ Diagramas relacionados:
 - [História em quadrinhos](Unidade6_ProcessoGerenciamentoRequisitos/Imagens/historia%20em%20quadrinho.md)
 - [Quadrinhos — imagens](Unidade6_ProcessoGerenciamentoRequisitos/Imagens/)
 - [Gestão ágil de software](Unidade7_EngenhariaRequisitosContextoAgil/Gest%C3%A3o%20%C3%81gil%20de%20Software.md)
-- [Matriz MoSCoW](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clinica_VidaMais_Unidade4_MoSCoW.pdf)
+- [Matriz MoSCoW](Unidade4_CaracterizacaoEngenhariaRequisitos/Atividade_Pratica_Clubify_Unidade4_MoSCoW.pdf)
 - [Diagrama de casos de uso](Unidade5_ProcessoDeProducaoDeRequisitos/Diagrama%20de%20caso%20de%20uso.png)
 - [Diagrama de classes](Unidade5_ProcessoDeProducaoDeRequisitos/Diagrama%20de%20classes.png)
 - [Lean Canvas](Unidade5_ProcessoDeProducaoDeRequisitos/Lean%20Canvas.jpeg)
@@ -230,7 +284,7 @@ Diagramas relacionados:
 │   ├── Atividade_Pratica_Engenharia_Requisitos_Clinica_VidaMais.pdf
 │   └── readme.md
 ├── Unidade4_CaracterizacaoEngenhariaRequisitos/
-│   ├── Atividade_Pratica_Clinica_VidaMais_Unidade4_MoSCoW.pdf
+│   ├── Atividade_Pratica_Clubify_Unidade4_MoSCoW.pdf
 │   └── readme.md
 ├── Unidade5_ProcessoDeProducaoDeRequisitos/
 │   ├── clubify/
